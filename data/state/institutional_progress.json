@@ -529,6 +529,26 @@
       "status": "saved",
       "rows": 779,
       "updated_at": "2026-12-01T08:09:11+08:00"
+    },
+    "2026-12-01:TWSE": {
+      "status": "saved",
+      "rows": 1074,
+      "updated_at": "2026-12-02T17:04:03+08:00"
+    },
+    "2026-12-02:TWSE": {
+      "status": "saved",
+      "rows": 1078,
+      "updated_at": "2026-12-02T17:04:06+08:00"
+    },
+    "2026-12-01:TPEx": {
+      "status": "saved",
+      "rows": 775,
+      "updated_at": "2026-12-02T17:04:09+08:00"
+    },
+    "2026-12-02:TPEx": {
+      "status": "saved",
+      "rows": 766,
+      "updated_at": "2026-12-02T17:04:11+08:00"
     }
   }
 }
