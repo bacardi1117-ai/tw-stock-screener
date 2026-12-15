@@ -619,6 +619,26 @@
       "status": "saved",
       "rows": 770,
       "updated_at": "2026-12-12T12:15:23+08:00"
+    },
+    "2026-12-14:TWSE": {
+      "status": "saved",
+      "rows": 1058,
+      "updated_at": "2026-12-15T16:43:22+08:00"
+    },
+    "2026-12-15:TWSE": {
+      "status": "saved",
+      "rows": 1049,
+      "updated_at": "2026-12-15T16:43:25+08:00"
+    },
+    "2026-12-14:TPEx": {
+      "status": "saved",
+      "rows": 759,
+      "updated_at": "2026-12-15T16:43:52+08:00"
+    },
+    "2026-12-15:TPEx": {
+      "status": "saved",
+      "rows": 751,
+      "updated_at": "2026-12-15T16:44:18+08:00"
     }
   }
 }
