@@ -654,6 +654,21 @@
       "status": "saved",
       "rows": 1062,
       "updated_at": "2026-12-18T01:14:53+08:00"
+    },
+    "2026-12-18:TWSE": {
+      "status": "saved",
+      "rows": 1076,
+      "updated_at": "2026-12-19T00:48:48+08:00"
+    },
+    "2026-12-17:TPEx": {
+      "status": "saved",
+      "rows": 760,
+      "updated_at": "2026-12-19T00:48:52+08:00"
+    },
+    "2026-12-18:TPEx": {
+      "status": "saved",
+      "rows": 755,
+      "updated_at": "2026-12-19T00:48:55+08:00"
     }
   }
 }
